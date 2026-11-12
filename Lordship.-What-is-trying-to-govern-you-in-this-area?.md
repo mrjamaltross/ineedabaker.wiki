@@ -1,7 +1,9 @@
 # Lord, what is trying to govern you in the Bridge House environment?
 **What have you been saying?**
+_Envy_ Be aware but not afraid when envy is present. The test will be created to reenforce the iron I am building inside and outside your territory. 
 
 **Do you need to remove access?**
+_Yes_
 
 **Do you need to change your environment?**
 

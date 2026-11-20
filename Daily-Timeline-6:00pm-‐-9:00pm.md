@@ -3,6 +3,9 @@
 ## (LADWP) Los Angeles Department of Water and Power
 ### Light (Service)
 ### Water (Nutrition)
+* Storage
+* Preparation
+* Stage
 
 ## (SoCalGas) Southern California Gas
 ### Gas (Protein)
@@ -13,6 +16,12 @@
 ## (SCE) Southern California Edison 
 ### Prime Contractor 
 ### Contractor
+* Tier 1 (Competent Person)
+_Life-threatening occupation and administration_
+* Tier 2 (Front-line_worker)
+_Routine threatening environment_
+* Tier 3 
+_Document the path towards near misses_
 ### Subcontractor        
 1. Competent Person
 2. Front-line-worker
@@ -24,4 +33,10 @@
 8. Public Awareness
 9. Risk Reduction
 10. Public Safety Power Shutoff 
+* Encourage open communication 
+* Ask clarifying concerns
+* Sign safety alignment before work
 11. Eliminate the Risk
+12. Project-specific (HASP) Hazard Assessment and Safety Plan
+13. Sanitation Bureau
+14. Union Contractor Advantage / Characteristic 

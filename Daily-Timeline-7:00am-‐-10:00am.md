@@ -91,23 +91,23 @@ Urges diligence and spiritual fervor in serving the Lord.
 
 ## 3. Pharaoh keep steadfast love and faithfulness around your neck. Dressed him in robes of fine linen and put a gold chain around his neck.
 
-### * Stubbornness
+### Stubbornness
 
 I rebuke a stiff-necked attitude and resistance to the spirit.
 
-### * Submission
+### Submission
 
 Ties commands and teachings around the neck.
 
-### * Wisdom
+### Wisdom
 
 Good promises to break oppressive yokes and bonds
 
-### * Honor
+### Honor
 
 Gold chains placed around the neck signify authority and high rank.
 
-### * Affection 
+### Affection 
 
 Jesus warns that causing a believer to sin is severe enough to warrant a millstone hung around the neck and thrown into the sea.
 

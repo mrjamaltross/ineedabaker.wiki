@@ -31,7 +31,7 @@ _"Then, because so many people were coming and going that they did not even have
 
 **_Jesus modeled stepping away from constant demands to recover physically and mentally._**
 
-## 6:45am _Hygiene Service_ Disease Prevention 
+## 6:45am _"Hygiene Service"_ Disease Prevention 
 
 **Hygiene Service > Disease Prevention >** Waste disposal > Bodily Stewardship > 
 

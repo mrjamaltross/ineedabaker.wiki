@@ -15,9 +15,64 @@ Whoever dwells in the shelter of the Most High will rest in the shadow of the Al
 
 **_Plea for deliverance when others harbor jealousy or plot harm._**
 
+**Psalm 37:1–3** 
+
+"Do not worry because of those who are evil or be envious of those who do wrong; for like the grass they will soon wither... Trust in the Lord and do good.”
+
+**_stay grounded in peace rather than reacting to someone else's hostility._**
+
+**Ephesians 6:11 —**
+
+"Put on the full armor of God, so that you can take your stand against the devil’s schemes.”
+
+**_Spiritual armor helps guard your heart and mind against the negativity and spiritual attacks linked to envy._**
+
+**Psalm 23:5 —**
+
+"You prepare a table before me in the presence of my enemies. You anoint (nominated) my head with oil; my cup overflows.” 
+
+**_God's blessing and favor remain secure even when others resent your success._**
+
+**Romans 12:21 —**
+
+"Do not be overcome by evil, but overcome evil with good."
+
+**_Responding with integrity and grace prevents another person's envy from stealing your peace._**
+
 ## 5:45am Soul Service _"Prayer"_ Overcoming Envy
 
 Having gratitude is the antidote to comparison, the grace to celebrate the successes of others, and the wisdom and contentment (pleasure) with one’s own life > Holding onto jealousy harms a person’s inner peace and physical well-being.
 
+**Proverbs 14:30**
 
+"A heart at peace gives life to the body, but envy rots the bones.”
 
+**_Holding onto jealousy harms a person's inner peace and physical well-being._**
+
+**James 3:16**
+
+"For where you have envy and selfish ambition, there you find disorder and every evil practice.” 
+
+**_Envy creates chaos and division rather than harmony._**
+
+**Proverbs 27:4**
+
+"Anger is cruel and fury overwhelming, but who can stand before jealousy?”
+
+**_How unchecked envy can really damage relationships._**
+
+**1 Corinthians 13:4**
+
+**_"Love is patient, love is kind. It does not envy, it does not boast, it is not proud.”_**
+
+**Philippians 4:11–12 —**
+
+"I have learned to be content whatever the circumstances. I know what it is to be in need, and I know what it is to have plenty. I have learned the secret of being content in any and every situation…”
+
+**_Walking in spiritual maturity replaces rivalry with mutual encouragement._**
+
+**1 Peter 2:1–2 —**
+
+"Therefore, rid yourselves of all malice and all deceit, hypocrisy, envy, and slander of every kind. Like newborn babies, crave pure spiritual milk, so that by it you may grow up in your salvation.” 
+
+**_Letting go of envy makes room for healthy spiritual growth._**

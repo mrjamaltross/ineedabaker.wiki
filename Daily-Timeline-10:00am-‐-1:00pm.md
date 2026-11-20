@@ -38,7 +38,24 @@ United by The Body of Christ
 
 Serve pastors, small group leaders, and families.
 
+## Life Group
 
+### Inspire people to love others before self and Christ above all.
 
+Equip everyday believers to live out their faith at church, at home, and in the workplace.
 
+## Facilitator 
 
+### Discover truth and growth 
+
+equip others, guide group discussions, fostering unity, listening well, and serving humble without dominating the room.
+
+## Robert Lewis 
+
+### Authentic Manhood
+### Intentional Family Leadership 
+### Bridging the gap between the church and the local community 
+
+* Reject Passivity (Avoid Responsibility)
+* Accept Responsibility (Owning one's duties)
+* Lead Courageously (Guide those around you)

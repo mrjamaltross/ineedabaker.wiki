@@ -76,3 +76,46 @@ Notes that service done to the least of these is done to Christ.
 ## Romans 12:11: 
 
 Urges diligence and spiritual fervor in serving the Lord.
+
+# 9:00am - 10:00am _“Chore”_ Daily Activities
+
+**Stretch Arms**
+
+1. Worship and Surrender.
+
+**Stretch Legs**
+
+2. Spirit and Faith
+
+**Stretch Neck**
+
+3. Pharaoh keep steadfast love and faithfulness around your neck. Dressed him in robes of fine linen and put a gold chain around his neck.
+
+* Stubbornness
+
+I rebuke a stiff-necked attitude and resistance to the spirit.
+
+* Submission
+
+Ties commands and teachings around the neck.
+
+* Wisdom
+
+Good promises to break oppressive yokes and bonds
+
+* Honor
+
+Gold chains placed around the neck signify authority and high rank.
+
+* Affection 
+
+Jesus warns that causing a believer to sin is severe enough to warrant a millstone hung around the neck and thrown into the sea.
+
+4. Stretch Shoulders
+
+A child is burn, a son is given and the government will be on his shoulders. He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. I will place on his shoulder the key to the house of David; what he opens no one can shuts, and what he shuts no one can open. 
+
+5. Breathing Exercises 
+
+The Lord God formed a man from the dust of the ground and breathed into his nostrils the breath of life, and the man became a living being. The spirit of God has made me; the breath of the Almighty gives me life.
+

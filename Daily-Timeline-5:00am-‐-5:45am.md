@@ -1,6 +1,6 @@
 # 5:00am Soul Service _"Scripture Reading"_ **Protect Against Envy**
 
-**Protect Against Envy** > Exploitation is designed to burnout competitors for personal gain >
+[**Protect Against Envy**](url) > Exploitation is designed to burnout competitors for personal gain >
 
 Ask God to shield you against traps and hostility. 
 

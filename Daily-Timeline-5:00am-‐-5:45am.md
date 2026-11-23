@@ -14,7 +14,7 @@ Whoever dwells in the shelter of the Most High will rest in the shadow of the Al
 
 **_Plea for deliverance when others harbor jealousy or plot harm._**
 
-**Psalm 37:1–3** 
+[**Psalm 37:1–3**](https://github.com/mrjamaltross/ineedabaker/issues/4#issuecomment-7104564486)
 
 "Do not worry because of those who are evil or be envious of those who do wrong; for like the grass they will soon wither... Trust in the Lord and do good.”
 

@@ -20,7 +20,7 @@ Whoever dwells in the shelter of the Most High will rest in the shadow of the Al
 
 **_stay grounded in peace rather than reacting to someone else's hostility._**
 
-[**Ephesians 6:11 ** ](https://github.com/mrjamaltross/ineedabaker/issues/5/artifacts/1)
+[**Ephesians 6:11 ** ](https://github.com/mrjamaltross/ineedabaker/issues/5#issuecomment-7140930004)
 
 "Put on the full armor of God, so that you can take your stand against the devil’s schemes.”
 

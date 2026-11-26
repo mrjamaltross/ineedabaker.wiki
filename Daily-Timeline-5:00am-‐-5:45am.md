@@ -26,7 +26,7 @@ Whoever dwells in the shelter of the Most High will rest in the shadow of the Al
 
 **_Spiritual armor helps guard your heart and mind against the negativity and spiritual attacks linked to envy._**
 
-**Psalm 23:5 —**
+[Psalm 23:5 —](https://github.com/mrjamaltross/Case-Management/issues/3#issuecomment-7195584114)
 
 "You prepare a table before me in the presence of my enemies. You anoint (nominated) my head with oil; my cup overflows.” 
 

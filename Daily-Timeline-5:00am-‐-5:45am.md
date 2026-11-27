@@ -54,7 +54,7 @@ Having gratitude is the antidote to comparison, the grace to celebrate the succe
 
 **_Envy creates chaos and division rather than harmony._**
 
-**Proverbs 27:4**
+[Proverbs 27:4](https://github.com/mrjamaltross/ineedabaker/wiki/Daily-Timeline-5:00am-%E2%80%90-5:45am)
 
 "Anger is cruel and fury overwhelming, but who can stand before jealousy?”
 

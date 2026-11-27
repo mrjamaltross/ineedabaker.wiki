@@ -32,7 +32,7 @@ Whoever dwells in the shelter of the Most High will rest in the shadow of the Al
 
 **_God's blessing and favor remain secure even when others resent your success._**
 
-**Romans 12:21 —**
+[Romans 12:21 —](https://github.com/mrjamaltross/Case-Management/issues/2#issuecomment-7209137602)
 
 "Do not be overcome by evil, but overcome evil with good."
 

@@ -48,7 +48,7 @@ Having gratitude is the antidote to comparison, the grace to celebrate the succe
 
 **_Holding onto jealousy harms a person's inner peace and physical well-being._**
 
-**James 3:16**
+[James 3:16](https://github.com/mrjamaltross/Case-Management/issues/2#issuecomment-7209346026)
 
 "For where you have envy and selfish ambition, there you find disorder and every evil practice.” 
 

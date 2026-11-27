@@ -70,7 +70,7 @@ Having gratitude is the antidote to comparison, the grace to celebrate the succe
 
 **_Walking in spiritual maturity replaces rivalry with mutual encouragement._**
 
-**1 Peter 2:1–2 —**
+[1 Peter 2:1–2 —](https://github.com/mrjamaltross/Case-Management/issues/2#issuecomment-7209637927)
 
 "Therefore, rid yourselves of all malice and all deceit, hypocrisy, envy, and slander of every kind. Like newborn babies, crave pure spiritual milk, so that by it you may grow up in your salvation.” 
 

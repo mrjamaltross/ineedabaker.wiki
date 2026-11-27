@@ -60,7 +60,7 @@ Having gratitude is the antidote to comparison, the grace to celebrate the succe
 
 **_How unchecked envy can really damage relationships._**
 
-**1 Corinthians 13:4**
+[1 Corinthians 13:4](https://github.com/mrjamaltross/Case-Management/issues/2#issuecomment-7209510180)
 
 **_"Love is patient, love is kind. It does not envy, it does not boast, it is not proud.”_**
 

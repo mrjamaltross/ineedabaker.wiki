@@ -64,7 +64,7 @@ Having gratitude is the antidote to comparison, the grace to celebrate the succe
 
 **_"Love is patient, love is kind. It does not envy, it does not boast, it is not proud.”_**
 
-**Philippians 4:11–12 —**
+[Philippians 4:11–12 —](https://github.com/mrjamaltross/Case-Management/issues/2#issuecomment-7209587353)
 
 "I have learned to be content whatever the circumstances. I know what it is to be in need, and I know what it is to have plenty. I have learned the secret of being content in any and every situation…”
 

@@ -12,21 +12,21 @@ God’s favor protect those who cause trouble and are envious. May the trouble m
 
 Whoever dwells in the shelter of the Most High will rest in the shadow of the Almighty. He’ll surely protect you from the (hunter’s) trap and the deadly disease. He’ll shield you with his feathers, and you’ll find safety under his wings. 
 
-# **_Plea for deliverance when others harbor jealousy or plot harm._**
+**_Plea for deliverance when others harbor jealousy or plot harm._**
 
-[**Psalm 37:1–3**](https://github.com/mrjamaltross/ineedabaker/issues/5)
+# [**Psalm 37:1–3**](https://github.com/mrjamaltross/ineedabaker/issues/5)
 
 "Do not worry because of those who are evil or be envious of those who do wrong; for like the grass they will soon wither... Trust in the Lord and do good.”
 
-# **_stay grounded in peace rather than reacting to someone else's hostility._**
+**_stay grounded in peace rather than reacting to someone else's hostility._**
 
-[Ephesians 6:11](https://github.com/mrjamaltross/ineedabaker/issues/5#issuecomment-7140930004)
+# [Ephesians 6:11](https://github.com/mrjamaltross/ineedabaker/issues/5#issuecomment-7140930004)
 
 "Put on the full armor of God, so that you can take your stand against the devil’s schemes.”
 
-# **_Spiritual armor helps guard your heart and mind against the negativity and spiritual attacks linked to envy._**
+**_Spiritual armor helps guard your heart and mind against the negativity and spiritual attacks linked to envy._**
 
-[Psalm 23:5 —](https://github.com/mrjamaltross/Case-Management/issues/3#issuecomment-7195584114)
+# [Psalm 23:5 —](https://github.com/mrjamaltross/Case-Management/issues/3#issuecomment-7195584114)
 
 "You prepare a table before me in the presence of my enemies. You anoint (nominated) my head with oil; my cup overflows.” 
 

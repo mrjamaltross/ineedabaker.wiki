@@ -42,7 +42,7 @@ Whoever dwells in the shelter of the Most High will rest in the shadow of the Al
 
 Having gratitude is the antidote to comparison, the grace to celebrate the successes of others, and the wisdom and contentment (pleasure) with one’s own life > Holding onto jealousy harms a person’s inner peace and physical well-being.
 
-**Proverbs 14:30**
+[Proverbs 14:30](https://github.com/mrjamaltross/Case-Management/issues/2#issuecomment-7209137602)
 
 "A heart at peace gives life to the body, but envy rots the bones.”
 

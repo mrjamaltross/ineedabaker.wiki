@@ -1,7 +1,7 @@
 # 6:00am _“Meditation”_ Rest, Energy, Limits, and Peaceful Environment
 **Spiritual Service > Meditation > Rest, Energy, Limits, and Peaceful recovery environment** > Meditate on the intention of your recovery from burnout 
 
-1. **Value Mismatch**
+1. [**Value Mismatch**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7257305047)
 
 Personal values and purpose clash with demands and culture in your environment
 

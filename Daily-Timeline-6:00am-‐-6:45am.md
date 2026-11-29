@@ -5,7 +5,7 @@
 
 Personal values and purpose clash with demands and culture in your environment
 
-2. **Depletion**
+2. [**Depletion**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7257708353)
 
 Too much pressure or too little energy to give.
 

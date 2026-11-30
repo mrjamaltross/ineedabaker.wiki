@@ -13,7 +13,7 @@ Too much pressure or too little energy to give.
 
 Trying every responsibilities that lead to taking on too much without adequate rest. 
 
-**Matthew 11:28-30--**
+[**Matthew 11:28-30--**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7287518349)
 
 __"Come to me, all you who are weary and burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart, and you will find rest for your souls."__
 

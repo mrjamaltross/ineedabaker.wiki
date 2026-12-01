@@ -19,7 +19,7 @@ __"Come to me, all you who are weary and burdened, and I will give you rest. Tak
 
 **_Jesus directly invites overworked and overwhelmed people to trade their heavy loads for his peace._**
 
-**Psalm 23:1–3 —**
+[**Psalm 23:1–3 —**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7324123411)
 
 __"The Lord is my shepherd, I lack nothing. He makes me lie down in green pastures, he leads me beside quiet waters, he refreshes my soul.”__
 

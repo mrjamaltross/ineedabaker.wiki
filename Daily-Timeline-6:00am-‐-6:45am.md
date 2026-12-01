@@ -25,7 +25,7 @@ __"The Lord is my shepherd, I lack nothing. He makes me lie down in green pastur
 
 **_Pictures rest as an active gift from God that restores a depleted spirit._**
 
-**Mark 6:31 —**
+[**Mark 6:31 —**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7325494390)
 
 _"Then, because so many people were coming and going that they did not even have a chance to eat, he said to them, 'Come with me by yourselves to a quiet place and get some rest.’"_
 

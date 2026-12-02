@@ -39,7 +39,7 @@ Instruct people to designate place outside the camp to relieve themselves and to
 
 **_Clean dead cells from your body to become fresh._**
 
-**Deuteronomy 23:12–13.**
+[**Deuteronomy 23:12–13.**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7355271605)
 
 Instructs people to designate a place outside the camp to relieve themselves and to carry a digging tool to cover their waste.
 

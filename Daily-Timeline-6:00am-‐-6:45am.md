@@ -33,7 +33,7 @@ _"Then, because so many people were coming and going that they did not even have
 
 ## 6:45am _"Hygiene Service"_ Disease Prevention 
 
-**Hygiene Service > Disease Prevention >** Waste disposal > Bodily Stewardship > 
+[**Hygiene Service > Disease Prevention >**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7349564075) Waste disposal > Bodily Stewardship > 
 
 Instruct people to designate place outside the camp to relieve themselves and to carry a digging tool to cover their waste. 
 

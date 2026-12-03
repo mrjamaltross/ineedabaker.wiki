@@ -47,22 +47,22 @@ Instructs people to designate a place outside the camp to relieve themselves and
 
 Commands that unused animal remains and waste be burned outside the camp to keep living spaces clean
 
-**Exodus 30:18–21.**
+[**Exodus 30:18–21.**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7379640897)
 
 Requires priests to wash their hands and feet with water from a bronze basin before entering the tent of meeting or approaching the altar.
 
-**Leviticus 15:5–13.**
+[**Leviticus 15:5–13.**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7379640897)
 
 Outlines washing clothes and bathing in running water after bodily discharges or touching contaminated bedding.
 
-**Exodus 19:10.** 
+[**Exodus 19:10.**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7379640897)
 
 Instructs the Israelites to wash their garments to consecrate themselves before meeting God. 
 
-**Leviticus 13:4–5, 46.**
+[**Leviticus 13:4–5, 46.**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7379640897)
 
 Establishes seven-day quarantine periods and living outside the camp for individuals with infectious skin diseases.
 
-**Leviticus 11:32–35. ]**
+[**Leviticus 11:32–35.**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7379640897)
 
 Directs that items touched by dead animals must be washed in water, or broken if made of porous clay.

@@ -43,7 +43,7 @@ Instruct people to designate place outside the camp to relieve themselves and to
 
 Instructs people to designate a place outside the camp to relieve themselves and to carry a digging tool to cover their waste.
 
-**Exodus 29:14 & Leviticus 4:11–12.**
+[**Exodus 29:14 & Leviticus 4:11–12.**](https://github.com/mrjamaltross/Case-Management/issues/5#issuecomment-7379640897)
 
 Commands that unused animal remains and waste be burned outside the camp to keep living spaces clean
 

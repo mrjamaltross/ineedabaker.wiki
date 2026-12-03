@@ -6,7 +6,7 @@
 **Explain Spiritual Scripture Devotion**
 
 1. Dreams (Spiritual Growth Plan)
-Encourage spiritual planning to serve God.
+[Encourage spiritual planning to serve God.](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7381267144)
 
 __Intentional written roadmap of daily habits, practices and goals. Align character core beliefs, and nurture spiritual health.__
 

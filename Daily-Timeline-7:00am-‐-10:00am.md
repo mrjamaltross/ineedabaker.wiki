@@ -18,7 +18,7 @@ __The moral, religious, or sacred obligations and practices that a person is exp
 
 __someone who provide mutual encouragement, accountability, and share spiritual practice.__
 
-4. Faith (Spiritual Transportation)
+4. Faith [(Spiritual Transportation)](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7414633418)
 
 __Moved physically or in consciousness from one spiritual realm to another through divine power rather than ordinary physical travel.__
 

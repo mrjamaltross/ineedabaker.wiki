@@ -10,7 +10,7 @@
 
 __Intentional written roadmap of daily habits, practices and goals. Align character core beliefs, and nurture spiritual health.__
 
-2. Habits (Performing Spiritual Duties)
+2. Habits ([Performing Spiritual Duties)](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7414633418)
 
 __The moral, religious, or sacred obligations and practices that a person is expected to fulfill as part of their faith (spiritual path).__
 

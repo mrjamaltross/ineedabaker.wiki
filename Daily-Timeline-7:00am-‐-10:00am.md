@@ -14,7 +14,7 @@ __Intentional written roadmap of daily habits, practices and goals. Align charac
 
 __The moral, religious, or sacred obligations and practices that a person is expected to fulfill as part of their faith (spiritual path).__
 
-3. Hopes (Spiritual Partnership)
+3. Hopes [(Spiritual Partnership)](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7423802159)
 
 __someone who provide mutual encouragement, accountability, and share spiritual practice.__
 

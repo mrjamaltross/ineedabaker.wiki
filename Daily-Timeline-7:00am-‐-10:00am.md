@@ -26,11 +26,11 @@ __Moved physically or in consciousness from one spiritual realm to another throu
 
 __The boundaries of individual self dissolved into a profound connection with the Divine, the universe, or another human soul.__
 
-6. Soul (Spiritual Vibration) 
+6. Soul [(Spiritual Vibration)](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7443473289)
 
 __Metaphysical(abstract) and holistic (development) concept describing the overall emotional, mental, and spiritual energy a person radiates based on their thoughts, feelings, and state of consciousness.
 
-7. Spirit [(Spiritual Color)](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7443473289)
+7. Spirit (Spiritual Color)
 
 __Emotional Color across chakra__
 

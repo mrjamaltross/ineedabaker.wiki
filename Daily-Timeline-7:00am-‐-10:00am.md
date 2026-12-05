@@ -30,7 +30,7 @@ __The boundaries of individual self dissolved into a profound connection with th
 
 __Metaphysical(abstract) and holistic (development) concept describing the overall emotional, mental, and spiritual energy a person radiates based on their thoughts, feelings, and state of consciousness.
 
-7. Spirit (Spiritual Color)
+7. Spirit [(Spiritual Color)](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7444918533)
 
 __Emotional Color across chakra__
 

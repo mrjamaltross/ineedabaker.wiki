@@ -22,7 +22,7 @@ __someone who provide mutual encouragement, accountability, and share spiritual 
 
 __Moved physically or in consciousness from one spiritual realm to another through divine power rather than ordinary physical travel.__
 
-5. Belief (Spiritual Union)
+5. Belief [(Spiritual Union)](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7439410782)
 
 __The boundaries of individual self dissolved into a profound connection with the Divine, the universe, or another human soul.__
 

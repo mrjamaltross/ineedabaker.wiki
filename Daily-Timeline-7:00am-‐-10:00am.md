@@ -48,7 +48,7 @@ __Emotional Color across chakra__
 
 __The deeply intertwined connection between a person’s inner emotional life and their core spiritual essence.__
 
-9. God (Emotional Pattern)
+9. God [(Emotional Pattern)](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7458644453)
 
 __The recurring, habitual ways you feel about specific triggers over time.__
 

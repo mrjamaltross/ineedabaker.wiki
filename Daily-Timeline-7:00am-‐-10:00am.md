@@ -44,7 +44,7 @@ __Emotional Color across chakra__
 
 **Representation during prayer and meditation that points beyond material world toward the inner transformation.**
 
-8. Jesus (Emotional Spirit)
+8. Jesus [(Emotional Spirit)](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7451675804)
 
 __The deeply intertwined connection between a person’s inner emotional life and their core spiritual essence.__
 

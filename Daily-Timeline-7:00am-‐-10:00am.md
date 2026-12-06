@@ -53,7 +53,7 @@ __The deeply intertwined connection between a person’s inner emotional life an
 __The recurring, habitual ways you feel about specific triggers over time.__
 
 
-## **Colossians 3:23-24**
+## [**Colossians 3:23-24**](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7466171446)
 
 Encourages working heartily as working for the Lord.
 

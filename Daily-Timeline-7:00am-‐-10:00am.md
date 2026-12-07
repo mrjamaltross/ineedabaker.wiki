@@ -61,7 +61,7 @@ Encourages working heartily as working for the Lord.
 
 Calls believers to use their freedom to serve one another through love.
 
-## **1 Peter 4:10:**
+[## **1 Peter 4:10:**](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7486110617)
 
 Instructs using personal gifts to steward God's grace by serving others.
 

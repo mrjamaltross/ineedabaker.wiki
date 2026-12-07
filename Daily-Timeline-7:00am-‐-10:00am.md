@@ -65,7 +65,7 @@ Calls believers to use their freedom to serve one another through love.
 
 Instructs using personal gifts to steward God's grace by serving others.
 
-## **Philippians 2:3–4:** 
+## [**Philippians 2:3–4:**](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7497198514) 
 
 Emphasizes humility and considering the interests of others.
 

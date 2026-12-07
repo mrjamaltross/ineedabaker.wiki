@@ -57,7 +57,7 @@ __The recurring, habitual ways you feel about specific triggers over time.__
 
 Encourages working heartily as working for the Lord.
 
-## **Galatians 5:13:**
+## [**Galatians 5:13:**](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7485078739)
 
 Calls believers to use their freedom to serve one another through love.
 

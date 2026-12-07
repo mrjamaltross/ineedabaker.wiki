@@ -69,7 +69,7 @@ Instructs using personal gifts to steward God's grace by serving others.
 
 Emphasizes humility and considering the interests of others.
 
-## **Matthew 25:40:** 
+## [**Matthew 25:40:**](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7498933833)
 
 Notes that service done to the least of these is done to Christ.
 

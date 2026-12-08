@@ -73,7 +73,7 @@ Emphasizes humility and considering the interests of others.
 
 Notes that service done to the least of these is done to Christ.
 
-## Romans 12:11: 
+## [Romans 12:11:](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7519661013)
 
 Urges diligence and spiritual fervor in serving the Lord.
 

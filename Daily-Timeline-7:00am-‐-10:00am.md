@@ -81,7 +81,7 @@ Urges diligence and spiritual fervor in serving the Lord.
 
  **Stretch Arms**
 
-## 1. Worship and Surrender.
+## [1. Worship and Surrender.](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7521060055)
 
 **Stretch Legs**
 

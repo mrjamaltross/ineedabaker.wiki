@@ -85,7 +85,7 @@ Urges diligence and spiritual fervor in serving the Lord.
 
 **Stretch Legs**
 
-## 2. Spirit and Faith
+## 2. [Spirit and Faith](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7526052974)
 
 **Stretch Neck**
 

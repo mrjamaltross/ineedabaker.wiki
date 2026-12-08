@@ -89,7 +89,7 @@ Urges diligence and spiritual fervor in serving the Lord.
 
 **Stretch Neck**
 
-## 3. Pharaoh keep steadfast love and faithfulness around your neck. Dressed him in robes of fine linen and put a gold chain around his neck.
+## [3. Pharaoh keep steadfast love and faithfulness around your neck. Dressed him in robes of fine linen and put a gold chain around his neck.](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7533190488)
 
 ### Stubbornness
 

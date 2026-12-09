@@ -101,7 +101,7 @@ Urges diligence and spiritual fervor in serving the Lord.
 
 ### Wisdom
 
-Good promises to break oppressive yokes and bonds
+[Good promises to break oppressive yokes and bonds](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7561810194)
 
 ### Honor
 

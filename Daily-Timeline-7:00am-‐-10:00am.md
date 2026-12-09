@@ -93,7 +93,7 @@ Urges diligence and spiritual fervor in serving the Lord.
 
 ### Stubbornness
 
-I rebuke a stiff-necked attitude and resistance to the spirit.
+[I rebuke a stiff-necked attitude and resistance to the spirit.](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7553754895)
 
 ### Submission
 

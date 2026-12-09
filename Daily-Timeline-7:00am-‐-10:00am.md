@@ -105,7 +105,7 @@ Urges diligence and spiritual fervor in serving the Lord.
 
 ### Honor
 
-Gold chains placed around the neck signify authority and high rank.
+[Gold chains placed around the neck signify authority and high rank.](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7562803328)
 
 ### Affection 
 

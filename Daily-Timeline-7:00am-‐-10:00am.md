@@ -97,7 +97,7 @@ Urges diligence and spiritual fervor in serving the Lord.
 
 ### Submission
 
-Ties commands and teachings around the neck.
+[Ties commands and teachings around the neck.](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7554515598)
 
 ### Wisdom
 

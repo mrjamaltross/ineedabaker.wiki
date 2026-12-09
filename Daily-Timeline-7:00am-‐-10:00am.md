@@ -109,7 +109,7 @@ Urges diligence and spiritual fervor in serving the Lord.
 
 ### Affection 
 
-Jesus warns that causing a believer to sin is severe enough to warrant a millstone hung around the neck and thrown into the sea.
+[Jesus warns that causing a believer to sin is severe enough to warrant a millstone hung around the neck and thrown into the sea.](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7566170091)
 
 ## 4. Stretch Shoulders
 

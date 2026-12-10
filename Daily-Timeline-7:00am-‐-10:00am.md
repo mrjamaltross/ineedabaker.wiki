@@ -113,7 +113,7 @@ Urges diligence and spiritual fervor in serving the Lord.
 
 ## 4. Stretch Shoulders
 
-A child is burn, a son is given and the government will be on his shoulders. He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. I will place on his shoulder the key to the house of David; what he opens no one can shuts, and what he shuts no one can open. 
+[A child is burn, a son is given and the government will be on his shoulders. He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. I will place on his shoulder the key to the house of David; what he opens no one can shuts, and what he shuts no one can open.](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7586263548)
 
 ## 5. Breathing Exercises 
 

@@ -117,5 +117,5 @@ Urges diligence and spiritual fervor in serving the Lord.
 
 ## 5. Breathing Exercises 
 
-The Lord God formed a man from the dust of the ground and breathed into his nostrils the breath of life, and the man became a living being. The spirit of God has made me; the breath of the Almighty gives me life.
+[The Lord God formed a man from the dust of the ground and breathed into his nostrils the breath of life, and the man became a living being. The spirit of God has made me; the breath of the Almighty gives me life.](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7586875186)
 

@@ -8,7 +8,7 @@
 
 # 10:15am - 11:00am "Life Group"
 
-## Peace Chapel
+## [Peace Chapel](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7702696823)
 
 ### Spiritual Family
 

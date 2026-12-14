@@ -1,6 +1,6 @@
 # 10:00am - 10:15am "House Inspection"
 
-## Rebuild California Alliance
+## [Rebuild California Alliance](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7702602201)
 
 ### Partnership 
 

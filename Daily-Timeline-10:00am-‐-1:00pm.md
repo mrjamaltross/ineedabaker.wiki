@@ -22,7 +22,7 @@ United by The Body of Christ
 
 God-breathed the Holy Spirit and equips believers for righteousness
 
-## Jesus
+## [Jesus](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7717740716)
 
 ### The perspective of His identity, mission, teachings, and sacrifice. The beginning was the word, word was with God. The Word became flesh, the flesh houses us.
 

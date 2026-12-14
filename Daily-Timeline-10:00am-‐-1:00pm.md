@@ -18,7 +18,7 @@ United by The Body of Christ
 
 ## Bible
 
-### The Law
+### [The Law](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7708804192)
 
 God-breathed the Holy Spirit and equips believers for righteousness
 

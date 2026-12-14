@@ -16,9 +16,9 @@ United by The Body of Christ
 
 ## God > Love > "I AM WHO I AM"
 
-## Bible
+## [Bible](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7708804192)
 
-### [The Law](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7708804192)
+### The Law
 
 God-breathed the Holy Spirit and equips believers for righteousness
 

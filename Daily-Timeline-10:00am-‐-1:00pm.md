@@ -26,7 +26,7 @@ God-breathed the Holy Spirit and equips believers for righteousness
 
 ### The perspective of His identity, mission, teachings, and sacrifice. The beginning was the word, word was with God. The Word became flesh, the flesh houses us.
 
-## Peace Chapel 
+## [Peace Chapel ](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7719838303)
 
 ### Spiritual Family
 

@@ -44,7 +44,7 @@ Serve pastors, small group leaders, and families.
 
 Equip everyday believers to live out their faith at church, at home, and in the workplace.
 
-## Facilitator 
+## [Facilitator ](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7737569742)
 
 ### Discover truth and growth 
 

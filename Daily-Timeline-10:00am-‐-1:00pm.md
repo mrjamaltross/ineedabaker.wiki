@@ -50,7 +50,7 @@ Equip everyday believers to live out their faith at church, at home, and in the 
 
 equip others, guide group discussions, fostering unity, listening well, and serving humble without dominating the room.
 
-## Robert Lewis 
+## [Robert Lewis](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7743879625)
 
 ### Authentic Manhood
 ### Intentional Family Leadership 

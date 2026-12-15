@@ -38,7 +38,7 @@ United by The Body of Christ
 
 Serve pastors, small group leaders, and families.
 
-## Life Group
+## [Life Group](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7726773822)
 
 ### Inspire people to love others before self and Christ above all.
 

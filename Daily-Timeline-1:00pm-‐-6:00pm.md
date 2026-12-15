@@ -2,7 +2,7 @@
 
 ## Inventory
 
-### Hair cut
+### [Hair cut](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7744683048)
 
 _Hygiene_
 

@@ -32,7 +32,7 @@ God-breathed the Holy Spirit and equips believers for righteousness
 
 United by The Body of Christ
 
-## Right Now Media
+## [Right Now Media](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7721414215)
 
 ### 2009 Bluefish TV merge with RightNow's 
 

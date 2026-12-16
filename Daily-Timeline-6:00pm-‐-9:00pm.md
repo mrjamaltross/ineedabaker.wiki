@@ -1,6 +1,6 @@
 # 6:00pm - 8:00pm "Online Zoom" Group Services
 
-## (LADWP) Los Angeles Department of Water and Power
+## [(LADWP) Los Angeles Department of Water and Power](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7784712255)
 ### Light (Service)
 ### Water (Nutrition)
 * Storage

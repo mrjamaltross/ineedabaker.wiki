@@ -7,7 +7,7 @@
 * Preparation
 * Stage
 
-## (SoCalGas) Southern California Gas
+## [(SoCalGas) Southern California Gas](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7828534231)
 ### Gas (Protein)
 
 ## Spectrum 

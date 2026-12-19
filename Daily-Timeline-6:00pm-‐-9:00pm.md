@@ -13,7 +13,7 @@
 ## [Spectrum](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7852711726) 
 ### Internet (Social Service)
 
-## (SCE) Southern California Edison 
+## [(SCE) Southern California Edison](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7875349289) 
 ### Prime Contractor 
 ### Contractor
 * Tier 1 (Competent Person)

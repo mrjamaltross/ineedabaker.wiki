@@ -28,7 +28,7 @@ _Document the path towards near misses_
 3. Customer Request
 4. Equipment 
 5. Produce
-6. Community Preparedness
+6. [Community Preparedness](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7879619812)
 7. Risk Reduction
 8. Public Awareness
 9. Risk Reduction
@@ -36,7 +36,7 @@ _Document the path towards near misses_
 * Encourage open communication 
 * Ask clarifying concerns
 * Sign safety alignment before work
-11. Eliminate the Risk
+11. [Eliminate the Risk](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7888284894)
 12. Project-specific (HASP) Hazard Assessment and Safety Plan
 13. Sanitation Bureau
 14. Union Contractor Advantage / Characteristic 

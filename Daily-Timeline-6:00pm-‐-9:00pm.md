@@ -38,5 +38,5 @@ _Document the path towards near misses_
 * Sign safety alignment before work
 11. [Eliminate the Risk](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7888284894)
 12. Project-specific (HASP) Hazard Assessment and Safety Plan
-13. Sanitation Bureau
+13. [Sanitation Bureau](https://github.com/mrjamaltross/Case-Management/issues/4#issuecomment-7897592457)
 14. Union Contractor Advantage / Characteristic 
